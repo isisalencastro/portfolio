@@ -2361,9 +2361,42 @@ header a.logo { text-decoration: none; }
 
 .iba-link-site:hover { color: var(--primary-color); }
 
+/* ID visual da IBA (guia-visual.md do iba-estudio): o No como simbolo no topo e a
+   faixa final no azul da marca, com o laranja so como destaque. */
+#iba-topo { position: relative; }
+
+.iba-simbolo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: auto;
+}
+
+#iba-chamada {
+    background: #185CB6;
+    border-color: #185CB6;
+    border-radius: 8px;
+}
+
+#iba-compromissos li,
+#iba-chamada .iba-link-site { color: #fff; }
+
+#iba-compromissos li::before { background: #FFBD59; }
+
+#iba-chamada #btn-iba {
+    background: #fff;
+    color: #121319;
+}
+
+#iba-chamada #btn-iba:hover { background: #FFBD59; }
+
+#iba-chamada .iba-link-site:hover { color: #FFBD59; }
+
 @media (max-width: 960px) {
     #iba-frentes { grid-template-columns: 1fr; }
     #iba-processo ol { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; }
+    .iba-simbolo { position: static; width: 96px; }
 }
 
 @media (max-width: 560px) {
