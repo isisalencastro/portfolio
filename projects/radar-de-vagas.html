@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
         <title>Job Radar | Isis Alencastro</title>
-        <meta name="description" content="A Python service collects internship postings, an LLM scores each new one against a profile, and only the good matches reach Notion." />
+        <meta name="description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
         <meta name="author" content="Isis Beatriz de Alencastro" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
         <link rel="canonical" href="https://isisalencastro.site/projects/radar-de-vagas.html" />
@@ -17,8 +17,8 @@
         <meta property="og:site_name" content="Isis Alencastro" />
         <meta property="og:url" content="https://isisalencastro.site/projects/radar-de-vagas.html" />
         <meta property="og:title" content="Job Radar | Isis Alencastro" />
-        <meta property="og:description" content="A Python service collects internship postings, an LLM scores each new one against a profile, and only the good matches reach Notion." />
-        <meta property="og:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=4" />
+        <meta property="og:description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
+        <meta property="og:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" />
         <meta property="og:image:alt" content="Job Radar project cover" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:locale:alternate" content="pt_BR" />
@@ -26,8 +26,8 @@
         <!-- Twitter / X -->
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Job Radar | Isis Alencastro" />
-        <meta name="twitter:description" content="A Python service collects internship postings, an LLM scores each new one against a profile, and only the good matches reach Notion." />
-        <meta name="twitter:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=4" />
+        <meta name="twitter:description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
+        <meta name="twitter:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" />
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,10 +48,10 @@
       "@id": "https://isisalencastro.site/projects/radar-de-vagas.html#projeto",
       "url": "https://isisalencastro.site/projects/radar-de-vagas.html",
       "name": "Job Radar",
-      "description": "A Python service collects internship postings, an LLM scores each new one against a profile, and only the good matches reach Notion.",
-      "image": "https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=4",
+      "description": "Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer.",
+      "image": "https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5",
       "inLanguage": "en",
-      "keywords": "Python, FastAPI, httpx, Pydantic, Docker, n8n, Claude API, Notion API, pytest",
+      "keywords": "Python, FastAPI, SQLite, Claude API, Pydantic, httpx, JavaScript, Docker, n8n, pytest",
       "author": {
         "@id": "https://isisalencastro.site/#isis"
       },
@@ -122,23 +122,24 @@
                 <nav class="case-trilha" aria-label="You are here">
                     <a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> <a href="../projects.html#ia">Back-end and AI</a>
                 </nav>
-                <p class="sobretitulo">Python service and AI workflow · 2026</p>
+                <p class="sobretitulo">Python app with AI scoring · 2026</p>
                 <h1 id="case-titulo">Job Radar<span class="logo-ponto">.</span></h1>
-                <p class="case-lead">A Python service collects internship postings, an LLM scores each new one against a profile, and only the good matches reach Notion.</p>
+                <p class="case-lead">Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer.</p>
                 <div class="case-acoes">
+                    <a href="https://isisalencastro.github.io/vagas-estagio-dev/" class="btn-case" target="_blank" rel="noopener noreferrer">Try the demo <span aria-hidden="true">↗</span></a>
                     <a href="https://github.com/isisalencastro/vagas-estagio-dev" class="btn-case" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
                 </div>
             </section>
 
             <figure id="case-capa">
-                <img src="../assets/images/capas-projetos/capa-proj-radar-vagas.png?v=4" alt="Job Radar project cover" width="1200" height="800" fetchpriority="high" />
+                <img src="../assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" alt="Job Radar project cover" width="1200" height="800" fetchpriority="high" />
             </figure>
 
             <div id="case-corpo">
                 <aside id="case-ficha" aria-label="Project details">
                     <dl>
                         <div><dt>Year</dt><dd>2026</dd></div>
-                        <div><dt>Type</dt><dd>Python service and AI workflow</dd></div>
+                        <div><dt>Type</dt><dd>Python app with AI scoring</dd></div>
                         <div><dt>Category</dt><dd>Back-end and AI</dd></div>
                         <div>
                             <dt>Tools</dt>
@@ -146,12 +147,13 @@
                                 <ul class="case-stack">
                                     <li>Python</li>
                                     <li>FastAPI</li>
-                                    <li>httpx</li>
+                                    <li>SQLite</li>
+                                    <li>Claude API</li>
                                     <li>Pydantic</li>
+                                    <li>httpx</li>
+                                    <li>JavaScript</li>
                                     <li>Docker</li>
                                     <li>n8n</li>
-                                    <li>Claude API</li>
-                                    <li>Notion API</li>
                                     <li>pytest</li>
                                 </ul>
                             </dd>
@@ -166,19 +168,19 @@
                     </section>
                     <section aria-labelledby="case-sec-2">
                         <h2 id="case-sec-2">How it works</h2>
-                        <p>A FastAPI service searches the sources in parallel and returns every posting in the same format, already without duplicates. An n8n workflow checks which ones are new, asks Claude for a score from 0 to 100 as structured JSON and saves the ones above the cut in Notion.</p>
+                        <p>A Python service searches the sources in parallel, puts every posting in the same format and drops the repeats. The new ones go to SQLite, and Claude gives each a score from 0 to 100 with the reason. I review them in a web interface or in the terminal, and move each one from saved to applied to interview. The n8n workflow that saves to Notion still works, as an option.</p>
                     </section>
                     <section aria-labelledby="case-sec-3">
                         <h2 id="case-sec-3">What was hard</h2>
-                        <p>The sources do not cooperate. Each one returns data its own way, one of them (Indeed) blocks automated access, and the same posting shows up in two places with different links. The service compares both the clean URL and the title and company pair, and says clearly in the response when a source failed.</p>
+                        <p>Trusting an answer from a model. Posting text comes from strangers, so the prompt treats it as data and never as instructions. Rules that must always hold are in Python, a refusal or a cut answer stays as "not scored" instead of becoming a zero, and a labelled set of postings measures false alarms and misses.</p>
                     </section>
                     <section aria-labelledby="case-decisoes">
                         <h2 id="case-decisoes">Decisions I made</h2>
                         <ul class="case-decisoes">
-                            <li><strong>Adapters per source</strong><span>Adding a source is one new file. Deduplication, scoring and storage do not change.</span></li>
-                            <li><strong>Pay for each posting once</strong><span>Known postings are dropped before the model is called.</span></li>
-                            <li><strong>No silent failure</strong><span>A blocked source becomes a note in the result, never an empty list that looks normal.</span></li>
-                            <li><strong>Closed by default</strong><span>The service publishes no port and requires an API key.</span></li>
+                            <li><strong>One adapter per source</strong><span>Adding a source is one new file. Deduplication, scoring and storage do not change.</span></li>
+                            <li><strong>Pay for each posting once</strong><span>Known postings never reach the model again, not even the rejected ones.</span></li>
+                            <li><strong>No silent failure</strong><span>A blocked source becomes a visible warning, never an empty list that looks normal.</span></li>
+                            <li><strong>It runs on its own</strong><span>The first version depended on n8n and Notion. Now one command opens it, and they are optional.</span></li>
                         </ul>
                     </section>
                     <section aria-labelledby="case-aprendi" class="case-aprendi">
