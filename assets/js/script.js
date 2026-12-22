@@ -1,4 +1,4 @@
-// Paginas em ingles ficam em /en/ com <html lang="en">
+// Ingles na raiz (<html lang="en">), portugues em /pt/
 const emIngles = document.documentElement.lang === 'en';
 
 // ------------------ BOTÃO VOLTA AO TOPO -------------------------------------
@@ -96,12 +96,14 @@ if (menuToggle && mobileMenu) {
 // ------------------------ AUTOTYPING AREAS DE TRABALHO ---------------------------------
 const texts = emIngles ? [
     "a Software Developer",
-    "an AI Engineer",
-    "a Content Creator"
+    "focused on Python and Back-end",
+    "into Mainframe Modernization",
+    "building with AI"
 ] : [
     "Desenvolvedora de Software",
-    "AI Engineer",
-    "Criadora de Conteúdo"
+    "com foco em Python e Back-end",
+    "em Modernização de Mainframe",
+    "que constrói com IA"
 ];
 
 const typingElement = document.getElementById('auto-typing');
