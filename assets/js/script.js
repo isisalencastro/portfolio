@@ -33,17 +33,6 @@ if (listaServicos && prevBtn && nextBtn) {
     });
 }
 
-//------------------------- CARROSSEL DE STACKS -----------------------------------
-const stackContainer = document.getElementById('icones-stacks');
-if (stackContainer) {
-    const stackItems = Array.from(stackContainer.children);
-    if (stackItems.length) {
-        stackItems.forEach(item => {
-            stackContainer.appendChild(item.cloneNode(true));
-        });
-    }
-}
-
 //------------------------------- MODO ESCURO ----------------------------------------
 const themeSwitch = document.getElementById('dark-mode-toggle');
 if (themeSwitch) {
@@ -96,14 +85,12 @@ if (menuToggle && mobileMenu) {
 // ------------------------ AUTOTYPING AREAS DE TRABALHO ---------------------------------
 const texts = emIngles ? [
     "a Software Developer",
-    "focused on Python and Back-end",
-    "into Mainframe Modernization",
-    "building with AI"
+    "a builder of my own projects",
+    "a content creator"
 ] : [
     "Desenvolvedora de Software",
-    "com foco em Python e Back-end",
-    "em Modernização de Mainframe",
-    "que constrói com IA"
+    "criadora dos próprios projetos",
+    "criadora de conteúdo"
 ];
 
 const typingElement = document.getElementById('auto-typing');
