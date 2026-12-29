@@ -89,28 +89,13 @@
         });
     }
 
-    // Personagem pixel do contato: respira depois de entrar e pula quando o email e copiado
+    // Boneca do contato: acena sozinha (WebP animado) e pula quando o email e copiado
     function ligaPersonagem() {
         var avatar = document.getElementById('avatar-contato');
         if (!avatar) return;
         var balao = avatar.querySelector('.avatar-balao');
         var textoBalao = balao ? balao.textContent : '';
         var timerBalao = null;
-
-        function comecaARespirar() {
-            window.setTimeout(function () { avatar.classList.add('parada'); }, 1300);
-        }
-
-        if ('IntersectionObserver' in window) {
-            var olho = new IntersectionObserver(function (entradas) {
-                if (!entradas[0].isIntersecting) return;
-                olho.disconnect();
-                comecaARespirar();
-            }, { threshold: 0.4 });
-            olho.observe(avatar);
-        } else {
-            comecaARespirar();
-        }
 
         document.addEventListener('email-copiado', function () {
             avatar.classList.remove('pulou');

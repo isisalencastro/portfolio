@@ -1963,7 +1963,7 @@ header nav a.link-iba {
     text-align: center;
 }
 
-/* ---- Personagem pixel: palco quadriculado, como uma tela de jogo ---- */
+/* ---- Boneca em guache: palco pintado, sem contorno ---- */
 #avatar-contato {
     position: relative;
     display: flex;
@@ -1975,13 +1975,7 @@ header nav a.link-iba {
     width: 220px;
     height: 240px;
     border-radius: 22px;
-    border: 1px solid var(--borda-escura);
-    background-color: rgba(15, 23, 42, 0.45);
-    background-image:
-        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-    background-size: 16px 16px;
-    background-position: -1px -1px;
+    background: #8fb2e8 url("../images/avatar/palco-guache.webp") center bottom / cover no-repeat;
     overflow: hidden;
     display: flex;
     align-items: flex-end;
@@ -1989,23 +1983,11 @@ header nav a.link-iba {
     position: relative;
 }
 
-/* chao em degraus de pixel */
-.avatar-palco::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 24px;
-    background: rgba(59, 130, 246, 0.25);
-    border-top: 4px solid rgba(147, 197, 253, 0.55);
-}
-
 .avatar-palco img {
-    width: 128px;
-    height: 160px;
-    image-rendering: pixelated;
-    margin-bottom: 20px;
+    display: block;
+    width: 189px;
+    height: 210px;
+    margin-bottom: 14px;
     transform-origin: 50% 100%;
     position: relative;
     z-index: 1;
@@ -2019,13 +2001,13 @@ header nav a.link-iba {
     font-weight: 700;
     font-size: 15px;
     padding: 9px 14px;
-    border-radius: 4px;
-    box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
     white-space: nowrap;
     transform-origin: 50% 100%;
 }
 
-/* rabinho do balao, em degraus de pixel */
+/* rabinho do balao */
 .avatar-balao::before {
     content: "";
     position: absolute;
@@ -2053,12 +2035,6 @@ footer.revelar.visivel .avatar-balao {
     transition: opacity 0.3s ease 0.9s, transform 0.4s var(--curva-mola) 0.9s;
 }
 
-/* Respiro parado: sobe e desce em degrau, como sprite */
-@keyframes respirar {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
-}
-
 /* Pulo quando o email e copiado */
 @keyframes pular {
     0% { transform: translateY(0) scaleY(1); }
@@ -2069,7 +2045,6 @@ footer.revelar.visivel .avatar-balao {
     100% { transform: translateY(0) scaleY(1); }
 }
 
-#avatar-contato.parada .avatar-palco img { animation: respirar 1.4s steps(2, jump-none) infinite; }
 #avatar-contato:hover .avatar-palco img,
 #avatar-contato.pulou .avatar-palco img { animation: pular 0.7s var(--curva) 1; }
 #avatar-contato.pulou .avatar-balao { animation: surgirFoco 0.35s var(--curva); }
@@ -2083,7 +2058,7 @@ footer.revelar.visivel .avatar-balao {
 
     #avatar-contato { order: -1; }
     .avatar-palco { width: 100%; max-width: 320px; height: 200px; }
-    .avatar-palco img { width: 104px; height: 130px; }
+    .avatar-palco img { width: 162px; height: 180px; margin-bottom: 10px; }
 
     #info-contato {
         grid-template-columns: 1fr;
