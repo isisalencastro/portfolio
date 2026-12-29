@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
         <title>Job Radar | Isis Alencastro</title>
-        <meta name="description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
+        <meta name="description" content="An n8n automation that finds internship postings, uses AI to score each new one and saves the good ones to Notion." />
         <meta name="author" content="Isis Beatriz de Alencastro" />
         <meta name="robots" content="index, follow, max-image-preview:large" />
         <link rel="canonical" href="https://isisalencastro.site/projects/radar-de-vagas.html" />
@@ -17,8 +17,8 @@
         <meta property="og:site_name" content="Isis Alencastro" />
         <meta property="og:url" content="https://isisalencastro.site/projects/radar-de-vagas.html" />
         <meta property="og:title" content="Job Radar | Isis Alencastro" />
-        <meta property="og:description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
-        <meta property="og:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" />
+        <meta property="og:description" content="An n8n automation that finds internship postings, uses AI to score each new one and saves the good ones to Notion." />
+        <meta property="og:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.jpg?v=6" />
         <meta property="og:image:alt" content="Job Radar project cover" />
         <meta property="og:locale" content="en_US" />
         <meta property="og:locale:alternate" content="pt_BR" />
@@ -26,8 +26,8 @@
         <!-- Twitter / X -->
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Job Radar | Isis Alencastro" />
-        <meta name="twitter:description" content="Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer." />
-        <meta name="twitter:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" />
+        <meta name="twitter:description" content="An n8n automation that finds internship postings, uses AI to score each new one and saves the good ones to Notion." />
+        <meta name="twitter:image" content="https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.jpg?v=6" />
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,8 +48,8 @@
       "@id": "https://isisalencastro.site/projects/radar-de-vagas.html#projeto",
       "url": "https://isisalencastro.site/projects/radar-de-vagas.html",
       "name": "Job Radar",
-      "description": "Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer.",
-      "image": "https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5",
+      "description": "An n8n automation that finds internship postings, uses AI to score each new one and saves the good ones to Notion.",
+      "image": "https://isisalencastro.site/assets/images/capas-projetos/capa-proj-radar-vagas.jpg?v=6",
       "inLanguage": "en",
       "author": {
         "@id": "https://isisalencastro.site/#isis"
@@ -121,24 +121,23 @@
                 <nav class="case-trilha" aria-label="You are here">
                     <a href="../projects.html">Projects</a> <span aria-hidden="true">/</span> <a href="../projects.html#ia">Back-end and AI</a>
                 </nav>
-                <p class="sobretitulo">App with AI scoring · 2026</p>
+                <p class="sobretitulo">n8n automation · 2026</p>
                 <h1 id="case-titulo">Job Radar<span class="logo-ponto">.</span></h1>
-                <p class="case-lead">Collects internship postings, asks Claude to score each new one against a profile and tracks the good ones up to the offer.</p>
+                <p class="case-lead">An n8n automation that finds internship postings, uses AI to score each new one and saves the good ones to Notion.</p>
                 <div class="case-acoes">
-                    <a href="https://isisalencastro.github.io/vagas-estagio-dev/" class="btn-case" target="_blank" rel="noopener noreferrer">Try the demo <span aria-hidden="true">↗</span></a>
                     <a href="https://github.com/isisalencastro/vagas-estagio-dev" class="btn-case" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
                 </div>
             </section>
 
             <figure id="case-capa">
-                <img src="../assets/images/capas-projetos/capa-proj-radar-vagas.png?v=5" alt="Job Radar project cover" width="1200" height="800" fetchpriority="high" />
+                <img src="../assets/images/capas-projetos/capa-proj-radar-vagas.jpg?v=6" alt="Job Radar project cover" width="1200" height="800" fetchpriority="high" />
             </figure>
 
             <div id="case-corpo">
                 <aside id="case-ficha" aria-label="Project details">
                     <dl>
                         <div><dt>Year</dt><dd>2026</dd></div>
-                        <div><dt>Type</dt><dd>App with AI scoring</dd></div>
+                        <div><dt>Type</dt><dd>n8n automation</dd></div>
                         <div><dt>Category</dt><dd>Back-end and AI</dd></div>
                     </dl>
                 </aside>
@@ -150,24 +149,25 @@
                     </section>
                     <section aria-labelledby="case-sec-2">
                         <h2 id="case-sec-2">How it works</h2>
-                        <p>A Python service searches the sources in parallel, puts every posting in the same format and drops the repeats. The new ones go to SQLite, and Claude gives each a score from 0 to 100 with the reason. I review them in a web interface or in the terminal, and move each one from saved to applied to interview. The n8n workflow that saves to Notion still works, as an option.</p>
+                        <p>It is one n8n workflow. Twice a day it searches two public sources, drops the repeats, opens each new posting to read the full description and asks AI for a score from 0 to 100, with the reason. Whatever scores 70 or more goes to a Notion table, where I follow each application.</p>
                     </section>
                     <section aria-labelledby="case-sec-3">
                         <h2 id="case-sec-3">What was hard</h2>
-                        <p>Trusting an answer from a model. Posting text comes from strangers, so the prompt treats it as data and never as instructions. Rules that must always hold are in Python, a refusal or a cut answer stays as "not scored" instead of becoming a zero, and a labelled set of postings measures false alarms and misses.</p>
+                        <p>Trusting an answer from a model. Posting text comes from strangers, so the prompt treats it as data and never as instructions. And the rule that cannot fail is code: what is not an internship never passes 39 points.</p>
+                        <p>The job sites were the other half. They slow down anyone who asks too fast, so the workflow opens one posting at a time, and the ones that did not open wait for the next run.</p>
                     </section>
                     <section aria-labelledby="case-decisoes">
                         <h2 id="case-decisoes">Decisions I made</h2>
                         <ul class="case-decisoes">
-                            <li><strong>One adapter per source</strong><span>Adding a source is one new file. Deduplication, scoring and storage do not change.</span></li>
-                            <li><strong>Pay for each posting once</strong><span>Known postings never reach the model again, not even the rejected ones.</span></li>
-                            <li><strong>No silent failure</strong><span>A blocked source becomes a visible warning, never an empty list that looks normal.</span></li>
-                            <li><strong>It runs on its own</strong><span>The first version depended on n8n and Notion. Now one command opens it, and they are optional.</span></li>
+                            <li><strong>Back to a single workflow</strong><span>The project had grown into an app, with a server and an interface. I went back to the automation: one file to import, and nothing else to maintain.</span></li>
+                            <li><strong>Pay for each posting once</strong><span>Known postings never reach the AI again, not even the rejected ones.</span></li>
+                            <li><strong>No silent failure</strong><span>If a source is blocked, the run ends with a visible error. An empty list never looks like a normal day.</span></li>
+                            <li><strong>No score in the dark</strong><span>A posting without its description is not judged by the title alone.</span></li>
                         </ul>
                     </section>
                     <section aria-labelledby="case-aprendi" class="case-aprendi">
                         <h2 id="case-aprendi">What I took away</h2>
-                        <p>The model is one step in the middle. Most of the work, and most of the reliability, is in the ordinary back-end code around it.</p>
+                        <p>Growing a project is not always improving it. The simpler version does the part that matters, and I can explain all of it in a minute.</p>
                     </section>
                 </div>
             </div>
